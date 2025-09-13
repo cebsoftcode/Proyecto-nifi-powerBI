@@ -1,0 +1,19 @@
+Curso;Identificador;cod_indicador;Indicador;Periodicidad;Escala;Objetivo;Valor-T1;Valor-T2;Valor-T3;Cod_SQ;Cod_PAA
+2021/22;IPC01.03;PC01;Nombre de amonestacions (T);Trimestral;;2;8.0;1;3;IPC01.03;
+2022/23;IPC01.03;PC01;Nombre de amonestacions (T);Trimestral;;10;9.0;10;2;IPC01.03;
+2023/24;IPC01.03;PC01;Nombre de amonestacions (T);Trimestral;;10;2.0;;;IPC01.03;
+2020/21;IPC01.03;PC01;Nombre de amonestacions (T);Trimestral;;10;0.0;0;13;IPC01.03;
+2021/22;IPC01.04;PC01;Nombre de expedients incoats (T);Trimestral;;1;0.0;1;1;IPC01.04;
+2022/23;IPC01.04;PC01;Nombre de expedients incoats (T);Trimestral;;1;2.0;0;0;IPC01.04;
+2023/24;IPC01.04;PC01;Nombre de expedients incoats (T);Trimestral;;1;0.0;;;IPC01.04;
+2020/21;IPC01.04;PC01;Nombre de expedients incoats (T);Trimestral;;1;0.0;0;0;IPC01.04;
+2021/22;IPC02.01;PC02;Alumnes en tot aprovat/total del grup (T);Trimestral;100;35;52,81;63,85;75,41;IPC02.01;
+2022/23;IPC02.01;PC02;Alumnes en tot aprovat/total del grup (T);Trimestral;100;35;51,03;63,47;71,86;IPC02.01;
+2023/24;IPC02.01;PC02;Alumnes en tot aprovat/total del grup (T);Trimestral;100;35;52.02;;;IPC02.01;
+2016/17;IPC02.01;PC02;Alumnes en tot aprovat/total del grup (T);Trimestral;100;35;38,11;53,80;65,91;IPC02.01;
+2017/18;IPC02.01;PC02;Alumnes en tot aprovat/total del grup (T);Trimestral;100;35;49,16;39,7;65,64;IPC02.01;
+2018/19;IPC02.01;PC02;Alumnes en tot aprovat/total del grup (T);Trimestral;100;35;45.0;43;68,67;IPC02.01;
+2019/20;IPC02.01;PC02;Alumnes en tot aprovat/total del grup (T);Trimestral;100;35;47,33;54,55;79,23;IPC02.01;
+2020/21;IPC02.01;PC02;Alumnes en tot aprovat/total del grup (T);Trimestral;100;35;48,43;63,35;72,45;IPC02.01;
+2022/23;IPC03.02-b;PC03;Valoración PAT;Trimestral;100;;74.0;58;63;;
+2023/24;IPC03.02-b;PC03;Valoración PAT;Trimestral;100;50;75.6;;;;

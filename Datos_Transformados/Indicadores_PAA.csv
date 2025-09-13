@@ -1,0 +1,100 @@
+Curso;Identificador;cod_indicador;Indicador;Periodicidad;Escala;Objetivo;Valor-A;Cod_SQ;Cod_PAA
+2021/22;PAA-1A1;1A;% preinscripció / vacants, per cicle;Anual;100;80;91;;PAA-1A1
+2022/23;PAA-1A1;1A;% preinscripció / vacants, per cicle;Anual;100;80;87;;PAA-1A1
+2020/21;PAA-1A1;1A;% preinscripció / vacants, per cicle;Anual;100;80;75;;PAA-1A1
+2021/22;PAA-1A2;1A;% abandonament;Anual;100;11;9,41;IPC02.10;PAA-1A2
+2022/23;PAA-1A2;1A;% abandonament;Anual;100;10,5;5,1;IPC02.10;PAA-1A2
+2020/21;PAA-1A2;1A;% abandonament;Anual;100;10,5;11,85;IPC02.10;PAA-1A2
+2021/22;PAA-1A3;1A;% alumnes promocionats de 1r a 2n GM;Anual;100;75;92,8;IPC02.07-a;PAA-1A3
+2022/23;PAA-1A3;1A;% alumnes promocionats de 1r a 2n GM;Anual;100;80;91,07;IPC02.07-a;PAA-1A3
+2020/21;PAA-1A3;1A;% alumnes promocionats de 1r a 2n GM;Anual;100;80;85,97;IPC02.07-a;PAA-1A3
+2021/22;PAA-1A4;1A;% alumnes promocionats de 1r a 2n GS;Anual;100;80;84,2;IPC02.07-b;PAA-1A4
+2022/23;PAA-1A4;1A;% alumnes promocionats de 1r a 2n GS;Anual;100;82;84,56;IPC02.07-b;PAA-1A4
+2020/21;PAA-1A4;1A;% alumnes promocionats de 1r a 2n GS;Anual;100;82;85,7;IPC02.07-b;PAA-1A4
+2021/22;PAA-1A5;1A;% alumnes titulats GM;Anual;100;70;80;IPC02.06;PAA-1A5
+2022/23;PAA-1A5;1A;% alumnes titulats GM;Anual;100;75;93,2;IPC02.06;PAA-1A5
+2020/21;PAA-1A5;1A;% alumnes titulats GM;Anual;100;75;84,56;IPC02.06;PAA-1A5
+2021/22;PAA-1A6;1A;% alumnes titulats GS;Anual;100;75;77,3;IPC02.05;PAA-1A6
+2022/23;PAA-1A6;1A;% alumnes titulats GS;Anual;100;77;91,5;IPC02.05;PAA-1A6
+2020/21;PAA-1A6;1A;% alumnes titulats GS;Anual;100;77;84,58;IPC02.05;PAA-1A6
+2021/22;PAA-1A7;1A;% alumnes semipresencial amb tots els mòduls superats (NE no computen);Anual;100;50;70,2;IPC02.11;PAA-1A7
+2022/23;PAA-1A7;1A;% alumnes semipresencial amb tots els mòduls superats (NE no computen);Anual;100;55;81,2;IPC02.11;PAA-1A7
+2020/21;PAA-1A7;1A;% alumnes semipresencial amb tots els mòduls superats (NE no computen);Anual;100;55;77,94;IPC02.11;PAA-1A7
+2021/22;PAA-1B1;1B;Satisfacció de l'alumnat respecte a l`activitat docent;Anual;10;8;8,5;IPC02.02;PAA-1B1
+2022/23;PAA-1B1;1B;Satisfacció de l'alumnat respecte a l`activitat docent;Anual;10;8;8,34;IPC02.02;PAA-1B1
+2016/17;PAA-1B1;1B;Satisfacció de l'alumnat respecte a l`activitat docent;Anual;10;8;8;IPC02.02;PAA-1B1
+2017/18;PAA-1B1;1B;Satisfacció de l'alumnat respecte a l`activitat docent;Anual;10;8;8;IPC02.02;PAA-1B1
+2018/19;PAA-1B1;1B;Satisfacció de l'alumnat respecte a l`activitat docent;Anual;10;8;8,33;IPC02.02;PAA-1B1
+2019/20;PAA-1B1;1B;Satisfacció de l'alumnat respecte a l`activitat docent;Anual;10;8;8,18;IPC02.02;PAA-1B1
+2020/21;PAA-1B1;1B;Satisfacció de l'alumnat respecte a l`activitat docent;Anual;10;8;8,66;IPC02.02;PAA-1B1
+2021/22;PAA-1B2;1B;Satisfacció del professor respecte a l'activitat docent [global];Anual;10;8;8,77;IPC02.03;PAA-1B2
+2022/23;PAA-1B2;1B;Satisfacció del professor respecte a l'activitat docent [global];Anual;10;8;8,84;IPC02.03;PAA-1B2
+2016/17;PAA-1B2;1B;Satisfacció del professor respecte a l'activitat docent [global];Anual;10;8;8,58;IPC02.03;PAA-1B2
+2017/18;PAA-1B2;1B;Satisfacció del professor respecte a l'activitat docent [global];Anual;10;8;8,53;IPC02.03;PAA-1B2
+2018/19;PAA-1B2;1B;Satisfacció del professor respecte a l'activitat docent [global];Anual;10;8;8,49;IPC02.03;PAA-1B2
+2019/20;PAA-1B2;1B;Satisfacció del professor respecte a l'activitat docent [global];Anual;10;8;8,83;IPC02.03;PAA-1B2
+2020/21;PAA-1B2;1B;Satisfacció del professor respecte a l'activitat docent [global];Anual;10;8;8,66;IPC02.03;PAA-1B2
+2021/22;PAA-1C1;1C;Satisfacció de l'alumnat amb la FCT;Anual;10;8;8,82;IPC04.02;PAA-1C1
+2022/23;PAA-1C1;1C;Satisfacció de l'alumnat amb la FCT;Anual;10;8;8,79;IPC04.02;PAA-1C1
+2016/17;PAA-1C1;1C;Satisfacció de l'alumnat amb la FCT;Anual;10;8;8,6;IPC04.02;PAA-1C1
+2017/18;PAA-1C1;1C;Satisfacció de l'alumnat amb la FCT;Anual;10;8;8,45;IPC04.02;PAA-1C1
+2018/19;PAA-1C1;1C;Satisfacció de l'alumnat amb la FCT;Anual;10;8;8,6;IPC04.02;PAA-1C1
+2020/21;PAA-1C1;1C;Satisfacció de l'alumnat amb la FCT;Anual;10;8;8,84;IPC04.02;PAA-1C1
+2021/22;PAA-1C2;1C;Satisfacció d’empreses amb la FCT;Anual;10;8;9,11;IPC04.03;PAA-1C2
+2022/23;PAA-1C2;1C;Satisfacció d’empreses amb la FCT;Anual;10;8;9,15;IPC04.03;PAA-1C2
+2016/17;PAA-1C2;1C;Satisfacció d’empreses amb la FCT;Anual;10;8;8,96;IPC04.03;PAA-1C2
+2017/18;PAA-1C2;1C;Satisfacció d’empreses amb la FCT;Anual;10;8;9,04;IPC04.03;PAA-1C2
+2018/19;PAA-1C2;1C;Satisfacció d’empreses amb la FCT;Anual;10;8;9,38;IPC04.03;PAA-1C2
+2020/21;PAA-1C2;1C;Satisfacció d’empreses amb la FCT;Anual;10;8;9,24;IPC04.03;PAA-1C2
+2021/22;PAA-1D1;1D;% alumnes contractats després de FCT;Anual;100;40;47,59;IPC05.03;PAA-1D1
+2022/23;PAA-1D1;1D;% alumnes contractats després de FCT;Anual;100;45;50;IPC05.03;PAA-1D1
+2016/17;PAA-1D1;1D;% alumnes contractats després de FCT;Anual;100;45;43;IPC05.03;PAA-1D1
+2017/18;PAA-1D1;1D;% alumnes contractats després de FCT;Anual;100;45;44;IPC05.03;PAA-1D1
+2018/19;PAA-1D1;1D;% alumnes contractats després de FCT;Anual;100;45;56;IPC05.03;PAA-1D1
+2019/20;PAA-1D1;1D;% alumnes contractats després de FCT;Anual;100;45;26;IPC05.03;PAA-1D1
+2020/21;PAA-1D1;1D;% alumnes contractats després de FCT;Anual;100;45;39;IPC05.03;PAA-1D1
+2021/22;PAA-1D2;1D;% alumnes contratacts després de 6 mesos de titular;Anual;100;70;84,1;IPC05.04;PAA-1D2
+2022/23;PAA-1D2;1D;% alumnes contratacts després de 6 mesos de titular;Anual;100;65;91;IPC05.04;PAA-1D2
+2019/20;PAA-1D2;1D;% alumnes contratacts després de 6 mesos de titular;Anual;100;65;77;IPC05.04;PAA-1D2
+2020/21;PAA-1D2;1D;% alumnes contratacts després de 6 mesos de titular;Anual;100;65;79,8;IPC05.04;PAA-1D2
+2021/22;PAA-2A1;2A;LABORA: % abandonament per motius no laborals;Anual;100;30;10;IPC05.01;PAA-2A1
+2022/23;PAA-2A1;2A;LABORA: % abandonament per motius no laborals;Anual;100;25;20,68;IPC05.01;PAA-2A1
+2020/21;PAA-2A1;2A;LABORA: % abandonament per motius no laborals;Anual;100;25;30;IPC05.01;PAA-2A1
+2021/22;PAA-2A2;2A;LABORA: % alumnes titulats;Anual;100;85;94;IPC05.02;PAA-2A2
+2022/23;PAA-2A2;2A;LABORA: % alumnes titulats;Anual;100;87;100;IPC05.02;PAA-2A2
+2020/21;PAA-2A2;2A;LABORA: % alumnes titulats;Anual;100;87;60;IPC05.02;PAA-2A2
+2021/22;PAA-2B1;2B;LABORA: % alumnes contractats desprès de PNL;Anual;100;20;43,75;IPC04.04;PAA-2B1
+2022/23;PAA-2B1;2B;LABORA: % alumnes contractats desprès de PNL;Anual;100;25;59,09;IPC04.04;PAA-2B1
+2020/21;PAA-2B1;2B;LABORA: % alumnes contractats desprès de PNL;Anual;100;25;50;IPC04.04;PAA-2B1
+2021/22;PAA-2B2;2B;LABORA: % alumnes contractats després de 6 mesos de titular;Anual;100;30;80;IPC04.05;PAA-2B2
+2022/23;PAA-2B2;2B;LABORA: % alumnes contractats després de 6 mesos de titular;Anual;100;40;67;IPC04.05;PAA-2B2
+2021/22;PAA-2C1;2C;LABORA: Satisfacció de l`alumnat respecte a l`activitat docent;Anual;10;8;9,58;IPC05.05;PAA-2C1
+2022/23;PAA-2C1;2C;LABORA: Satisfacció de l`alumnat respecte a l`activitat docent;Anual;10;8;9,16;IPC05.05;PAA-2C1
+2020/21;PAA-2C1;2C;LABORA: Satisfacció de l`alumnat respecte a l`activitat docent;Anual;10;8;9,08;IPC05.05;PAA-2C1
+2021/22;PAA-2C2;2C;LABORA: Satisfacció del professor respecte a l`activitat docent [global];Anual;10;8;8,77;IPC05.06;PAA-2C2
+2022/23;PAA-2C2;2C;LABORA: Satisfacció del professor respecte a l`activitat docent [global];Anual;10;8;8,99;IPC05.06;PAA-2C2
+2021/22;PAA-3A1;3A;nº famílies professionals que participen en el PEAC;Anual;5;1;4;;PAA-3A1
+2022/23;PAA-3A1;3A;nº famílies professionals que participen en el PEAC;Anual;5;3;3;;PAA-3A1
+2019/20;PAA-3A1;3A;nº famílies professionals que participen en el PEAC;Anual;5;3;3;;PAA-3A1
+2020/21;PAA-3A1;3A;nº famílies professionals que participen en el PEAC;Anual;5;3;4;;PAA-3A1
+2022/23;PAA-3B1;3B;nivell d'aprofitament de l'orientació dels participants en les accions formatives (enquestes);Anual;10;7;7,92;;PAA-3B1
+2021/22;PAA-4A1;4A;% professors que participen en projectes i accions d'innovació;Anual;100;8;33,6;;PAA-4A1
+2022/23;PAA-4A1;4A;% professors que participen en projectes i accions d'innovació;Anual;100;7;61;;PAA-4A1
+2021/22;PAA-4B1;4B;nº equips d'estudiants que participen a convocatòries d’emprenedories (SECOT i altres);Anual;;2;9;;PAA-4B1
+2022/23;PAA-4B1;4B;nº equips d'estudiants que participen a convocatòries d’emprenedories (SECOT i altres);Anual;;4;15;;PAA-4B1
+2021/22;PAA-5A1;5A;% alumnes de 2n presencials que participen en mobilitat;Anual;100;3;1,08;;PAA-5A1
+2022/23;PAA-5A1;5A;% alumnes de 2n presencials que participen en mobilitat;Anual;100;3;4;;PAA-5A1
+2021/22;PAA-5A2;5A;% professorat que participen en mobilitat;Anual;100;3;3,36;;PAA-5A2
+2022/23;PAA-5A2;5A;% professorat que participen en mobilitat;Anual;100;3;4;;PAA-5A2
+2021/22;PAA-5A3;5A;nº projectes Erasmus+/internacionals realitzats anualment;Anual;;2;4;;PAA-5A3
+2022/23;PAA-5A3;5A;nº projectes Erasmus+/internacionals realitzats anualment;Anual;;3;3;;PAA-5A3
+2021/22;PAA-6A1;6A;Projecte redactat;Anual;1;1;0;;PAA-6A1
+2022/23;PAA-6A1;6A;Projecte redactat;Anual;1;0;0;;PAA-6A1
+2019/20;PAA-6A1;6A;Projecte redactat;Anual;1;0;0;;PAA-6A1
+2020/21;PAA-6A1;6A;Projecte redactat;Anual;1;0;0;;PAA-6A1
+2021/22;PAA-6B1;6B;Definició de la plantilla orgànica de centre;Anual;8;6;6;;PAA-6B1
+2022/23;PAA-6B1;6B;Definició de la plantilla orgànica de centre;Anual;8;6;8;;PAA-6B1
+2021/22;PAA-6B2;6B;Provisió de la plantilla orgànica de centre;Anual;8;6;4;;PAA-6B2
+2022/23;PAA-6B2;6B;Provisió de la plantilla orgànica de centre;Anual;8;6;6;;PAA-6B2
+2021/22;PAA-6C1;6C;Quadre de comandament integral;Anual;1;1;0;;PAA-6C1
+2022/23;PAA-6C1;6C;Quadre de comandament integral;Anual;1;0;0;;PAA-6C1
